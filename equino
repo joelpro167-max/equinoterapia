@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equinoterapia - Beneficios y Qué es</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Hero -->
+  <section class="relative bg-green-800">
+    <img src="https://images.unsplash.com/photo-1504814532849-92727db4d92f?auto=format&fit=crop&w=1600&q=80" alt="Equinoterapia" class="w-full h-[500px] object-cover opacity-60">
+    <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-4">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4 drop-shadow-lg">Equinoterapia</h1>
+      <p class="text-lg md:text-xl max-w-2xl">Descubre cómo los caballos pueden transformar el bienestar físico, emocional y cognitivo de las personas</p>
+      <a href="#beneficios" class="mt-6 bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-xl shadow-lg">Ver Beneficios</a>
+    </div>
+  </section>
+
+  <!-- ¿Qué es la equinoterapia? -->
+  <section class="max-w-6xl mx-auto py-12 px-6 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <h2 class="text-3xl font-bold text-green-700 mb-4">¿Qué es la equinoterapia?</h2>
+      <p class="mb-4">
+        La <strong>equinoterapia</strong> es una terapia integral que utiliza al caballo como 
+        herramienta para promover el desarrollo físico, emocional, cognitivo y social de las personas.
+      </p>
+      <p>
+        El movimiento tridimensional del caballo estimula músculos, articulaciones y coordinación, 
+        mientras que el vínculo emocional con el animal favorece la autoestima y la confianza.
+      </p>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1597424218787-658d8f9f9f7c?auto=format&fit=crop&w=1000&q=80" alt="Caballo terapia" class="rounded-2xl shadow-xl">
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section id="beneficios" class="bg-green-50 py-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-green-700 mb-10">Beneficios de la Equinoterapia</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+          <img src="https://images.unsplash.com/photo-1605664048769-04e2fcfbe5e0?auto=format&fit=crop&w=800&q=80" alt="Beneficio físico" class="rounded-xl mb-4">
+          <h3 class="text-xl font-bold mb-2 text-green-700">Físicos</h3>
+          <p>Mejora el equilibrio, la postura, la fuerza muscular y la coordinación motora.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+          <img src="https://images.unsplash.com/photo-1518081461904-9ac9755f196b?auto=format&fit=crop&w=800&q=80" alt="Beneficio psicológico" class="rounded-xl mb-4">
+          <h3 class="text-xl font-bold mb-2 text-green-700">Psicológicos</h3>
+          <p>Incrementa la autoestima, la confianza en uno mismo y reduce la ansiedad.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+          <img src="https://images.unsplash.com/photo-1517832207067-4db24a2ae47c?auto=format&fit=crop&w=800&q=80" alt="Beneficio cognitivo" class="rounded-xl mb-4">
+          <h3 class="text-xl font-bold mb-2 text-green-700">Cognitivos</h3>
+          <p>Favorece la concentración, la memoria y la atención.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+          <img src="https://images.unsplash.com/photo-1601974785095-2c442a23b8df?auto=format&fit=crop&w=800&q=80" alt="Beneficio social" class="rounded-xl mb-4">
+          <h3 class="text-xl font-bold mb-2 text-green-700">Sociales</h3>
+          <p>Promueve la comunicación, el trabajo en equipo y la empatía.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Beneficio sensorial" class="rounded-xl mb-4">
+          <h3 class="text-xl font-bold mb-2 text-green-700">Sensoriales</h3>
+          <p>Estimula el sistema vestibular y propioceptivo mediante el movimiento del caballo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Para quién es recomendable -->
+  <section class="max-w-6xl mx-auto py-12 px-6 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <img src="https://images.unsplash.com/photo-1561406636-4c1d2598b8b3?auto=format&fit=crop&w=1000&q=80" alt="Niños en equinoterapia" class="rounded-2xl shadow-xl">
+    </div>
+    <div>
+      <h2 class="text-3xl font-bold text-green-700 mb-4">¿Para quién está recomendada?</h2>
+      <p class="mb-4">
+        La equinoterapia está dirigida a niños, jóvenes y adultos con condiciones como: 
+        parálisis cerebral, autismo, síndrome de Down, esclerosis múltiple, problemas de aprendizaje, 
+        déficit de atención, depresión, ansiedad, entre otras.
+      </p>
+      <p>Es adaptable a distintas edades y necesidades especiales.</p>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="bg-green-800 text-white py-12 text-center">
+    <h2 class="text-3xl font-bold mb-4">Conoce más sobre esta terapia transformadora</h2>
+    <p class="max-w-2xl mx-auto mb-6">La equinoterapia puede cambiar vidas, combinando la fuerza curativa de los caballos con la dedicación de los terapeutas.</p>
+    <a href="#contacto" class="bg-white text-green-800 px-6 py-3 rounded-xl shadow-lg hover:bg-gray-100">Contáctanos</a>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contacto" class="bg-green-900 text-white text-center p-6">
+    <p>© 2025 Equinoterapia Bienestar | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
